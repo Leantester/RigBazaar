@@ -1,0 +1,6 @@
+{
+  "name": "RigCraft India",
+  "description": "Custom PC builder and laptop guide for the Indian market with real-time AI market trends and compatibility checks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
